@@ -1,0 +1,25 @@
+JOBS
+RUN   ATT  JOB_ID  NAME          OUTCOME    QUEUE     RUN      UPLOAD
+1001  1    5001    test          success    3.00      5.00     success
+1001  1    5002    build         failure    1.00      4.00     skipped
+1001  2    5003    build         success    2.00      5.50     success
+1002  1    5004    deploy-check  cancelled  unknown   unknown  not_found
+1002  1    5005    lint          success    rejected  2.00     not_found
+
+ATTEMPTS
+RUN   ATT  WORKFLOW  STATUS     OUTCOME    JOBS  QUEUE    RUN   UNMEASURED_Q/R
+1001  1    CI        unknown    unknown    2     4.00     9.00  0/0
+1001  2    CI        completed  success    1     2.00     5.50  0/0
+1002  1    Nightly   completed  cancelled  2     unknown  2.00  2/1
+
+TOTALS
+jobs: 5, run attempts: 3, duplicates ignored: 1
+queue minutes: 6.00 (2 unmeasured)
+run minutes: 16.50 (1 unmeasured)
+job outcomes: cancelled=1 failure=1 success=3
+upload steps: success=2 skipped=1 failure=0 other=0
+
+ISSUES (1)
+run 1002 attempt 1 job 5005: negative_queue: start precedes queue time; duration rejected
+
+Wall-clock minutes only; not billed minutes.

@@ -1,0 +1,14 @@
+dimension,known,name,runner_id,runner_group,jobs,eligible,measured,unknown,rejected,not_applicable,total_seconds,median_seconds,longest_seconds
+workflow,true,CI,,,5,4,3,1,0,1,400,90,300
+workflow,true,Nightly,,,2,2,2,0,0,0,244.5,122.25,240.5
+workflow,false,unknown,,,1,1,0,0,1,0,,,
+requested_label,true,linux,,,4,4,3,1,0,0,630.5,240.5,300
+requested_label,true,self-hosted,,,4,4,3,1,0,0,630.5,240.5,300
+requested_label,true,gpu,,,3,3,2,1,0,0,540.5,270.25,300
+requested_label,true,ubuntu-latest,,,3,2,1,0,1,1,10,10,10
+requested_label,false,unknown,,,1,1,1,0,0,0,4,4,4
+observed_runner,true,runner-gpu,42,GPU,2,2,2,0,0,0,540.5,270.25,300
+observed_runner,true,runner-a,41,Default,1,1,1,0,0,0,90,90,90
+observed_runner,true,GitHub Actions 1,31,GitHub Actions,1,1,1,0,0,0,10,10,10
+observed_runner,true,GitHub Actions 2,32,GitHub Actions,1,1,0,0,1,0,,,
+observed_runner,false,unknown,,unknown,2,2,1,1,0,0,4,4,4

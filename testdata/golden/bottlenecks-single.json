@@ -1,0 +1,92 @@
+{
+  "report": "bottlenecks",
+  "schema_version": 1,
+  "note": "Wall-clock seconds from job creation to start. Largest measured total first, unknown last. A job counts under every label it requested, so label rows overlap.",
+  "summary": {
+    "run_attempts": 1,
+    "duplicates_ignored": 0,
+    "jobs": 1,
+    "created_to_started": {
+      "eligible": 1,
+      "measured": 1,
+      "unknown": 0,
+      "rejected": 0,
+      "not_applicable": 0,
+      "total_seconds": 180,
+      "median_seconds": 180
+    },
+    "longest_seconds": 180
+  },
+  "by_workflow": {
+    "known_jobs": 1,
+    "unknown_jobs": 0,
+    "not_applicable_jobs": 0,
+    "groups": [
+      {
+        "known": true,
+        "name": "CI",
+        "jobs": 1,
+        "created_to_started": {
+          "eligible": 1,
+          "measured": 1,
+          "unknown": 0,
+          "rejected": 0,
+          "not_applicable": 0,
+          "total_seconds": 180,
+          "median_seconds": 180
+        },
+        "longest_seconds": 180
+      }
+    ]
+  },
+  "by_requested_label": {
+    "known_jobs": 1,
+    "unknown_jobs": 0,
+    "not_applicable_jobs": 0,
+    "groups": [
+      {
+        "known": true,
+        "name": "ubuntu-latest",
+        "jobs": 1,
+        "created_to_started": {
+          "eligible": 1,
+          "measured": 1,
+          "unknown": 0,
+          "rejected": 0,
+          "not_applicable": 0,
+          "total_seconds": 180,
+          "median_seconds": 180
+        },
+        "longest_seconds": 180
+      }
+    ]
+  },
+  "by_observed_runner": {
+    "known_jobs": 0,
+    "unknown_jobs": 1,
+    "not_applicable_jobs": 0,
+    "groups": [
+      {
+        "known": false,
+        "name": "unknown",
+        "runner": {
+          "id": null,
+          "name": "unknown",
+          "group": "unknown"
+        },
+        "jobs": 1,
+        "created_to_started": {
+          "eligible": 1,
+          "measured": 1,
+          "unknown": 0,
+          "rejected": 0,
+          "not_applicable": 0,
+          "total_seconds": 180,
+          "median_seconds": 180
+        },
+        "longest_seconds": 180
+      }
+    ]
+  },
+  "issues": []
+}

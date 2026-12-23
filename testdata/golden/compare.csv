@@ -1,0 +1,6 @@
+workflow,job,status,route_change,before_requested_routes,after_requested_routes,before_jobs,after_jobs,before_created_to_started_measured,after_created_to_started_measured,before_created_to_started_median_seconds,after_created_to_started_median_seconds,created_to_started_delta_seconds,created_to_started_change,before_runtime_measured,after_runtime_measured,before_runtime_median_seconds,after_runtime_median_seconds,runtime_delta_seconds,runtime_change
+CI,audit,after_only,unknown,,ubuntu-latest,0,1,0,1,,6,,unknown,0,1,,10,,unknown
+CI,build,compared,same,ubuntu-latest,ubuntu-latest,2,2,2,2,25,15,-10,faster,2,2,280,290,10,slower
+CI,docs,compared,same,ubuntu-latest,ubuntu-latest,1,1,0,1,,4,,unknown,0,1,,20,,unknown
+CI,legacy,before_only,unknown,ubuntu-latest,,1,0,1,0,10,,,unknown,1,0,30,,,unknown
+CI,test (linux),compared,changed,ubuntu-latest,linux|self-hosted,1,1,1,1,40,5,-35,faster,1,1,120,100,-20,faster

@@ -1,0 +1,25 @@
+{
+  "total_count": 2,
+  "workflow_runs": [
+    {
+      "id": 1002,
+      "run_attempt": 1,
+      "name": "Nightly",
+      "event": "schedule",
+      "head_branch": "main",
+      "head_sha": "bbbb",
+      "status": "completed",
+      "conclusion": "cancelled"
+    },
+    {
+      "id": 1001,
+      "run_attempt": 2,
+      "name": "CI",
+      "event": "push",
+      "head_branch": "main",
+      "head_sha": "aaaa",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ]
+}

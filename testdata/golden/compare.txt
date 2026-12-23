@@ -1,0 +1,24 @@
+EXPORTS
+SIDE    JOBS  NORMAL  RETRY  NOT_SUCCESS  NO_IDENTITY  START_MEASURED  RUNTIME_MEASURED  RUNNER_KNOWN  FAILED  RECOVERED
+before  7     5       1      1            0            6/7             6/7               6/7           1       1
+after   6     5       0      1            0            5/6             5/6               5/6           0       0
+
+NORMAL WORKLOADS
+WORKFLOW  JOB           STATUS       ROUTE    CREATED_TO_START_S          RUNTIME_S
+CI        audit         after_only   unknown  none -> 6 [1/1]             none -> 10 [1/1]
+CI        build         compared     same     25 [2/2] -> 15 [2/2] (-10)  280 [2/2] -> 290 [2/2] (+10)
+CI        docs          compared     same     unknown [0/1] -> 4 [1/1]    unknown [0/1] -> 20 [1/1]
+CI        legacy        before_only  unknown  10 [1/1] -> none            30 [1/1] -> none
+CI        test (linux)  compared     changed  40 [1/1] -> 5 [1/1] (-35)   120 [1/1] -> 100 [1/1] (-20)
+
+SUMMARY
+workloads: 3 compared, 1 before only, 1 after only
+created to start: 2 faster, 0 slower, 0 same, 1 unknown
+runtime: 1 faster, 1 slower, 0 same, 1 unknown
+jobs present in both exports: 0
+
+ISSUES BEFORE (0)
+
+ISSUES AFTER (0)
+
+Normal workload: first-attempt jobs that succeeded. Medians use measured jobs only. A difference does not prove its cause.

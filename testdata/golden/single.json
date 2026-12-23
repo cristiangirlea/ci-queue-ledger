@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "note": "Wall-clock minutes only; not billed minutes.",
+  "totals": {
+    "attempts": 1,
+    "duplicates_ignored": 0,
+    "jobs": 1,
+    "queue_minutes": 3.00,
+    "queue_unmeasured": 0,
+    "run_minutes": 5.00,
+    "run_unmeasured": 0,
+    "job_outcomes": {
+      "success": 1
+    },
+    "upload_steps": {
+      "success": 1,
+      "skipped": 0,
+      "failure": 0,
+      "other": 0
+    }
+  },
+  "attempts": [
+    {
+      "run_id": 1001,
+      "run_attempt": 1,
+      "run_record": false,
+      "workflow": "CI",
+      "event": "unknown",
+      "status": "unknown",
+      "outcome": "unknown",
+      "jobs": 1,
+      "queue_minutes": 3.00,
+      "queue_unmeasured": 0,
+      "run_minutes": 5.00,
+      "run_unmeasured": 0
+    }
+  ],
+  "jobs": [
+    {
+      "run_id": 1001,
+      "run_attempt": 1,
+      "job_id": 5001,
+      "workflow": "CI",
+      "name": "test",
+      "labels": [
+        "ubuntu-latest"
+      ],
+      "status": "completed",
+      "outcome": "success",
+      "queued_at": "2026-01-05T10:00:00Z",
+      "started_at": "2026-01-05T10:03:00Z",
+      "finished_at": "2026-01-05T10:08:00Z",
+      "queue_minutes": 3.00,
+      "queue_state": "measured",
+      "run_minutes": 5.00,
+      "run_state": "measured",
+      "upload_outcome": "success",
+      "upload_steps": {
+        "success": 1,
+        "skipped": 0,
+        "failure": 0,
+        "other": 0
+      }
+    }
+  ],
+  "issues": []
+}
