@@ -1,0 +1,4 @@
+# Real exports can name private repositories, branches and people.
+/exports/
+/ci-queue-ledger
+/ci-queue-ledger.exe
