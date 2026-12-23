@@ -1,0 +1,68 @@
+{
+  "total_count": 7,
+  "jobs": [
+    {
+      "id": 7001, "run_id": 2001, "run_attempt": 1, "workflow_name": "CI",
+      "head_branch": "main", "head_sha": "cccc", "name": "build",
+      "labels": ["ubuntu-latest"],
+      "runner_id": 11, "runner_name": "GitHub Actions 1", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-06T12:00:03Z", "started_at": "2026-01-06T12:00:13Z", "completed_at": "2026-01-06T12:05:00Z",
+      "steps": []
+    },
+    {
+      "id": 7002, "run_id": 2001, "run_attempt": 1, "workflow_name": "CI",
+      "head_branch": "main", "head_sha": "cccc", "name": "test (linux, 1.22)",
+      "labels": ["self-hosted", "linux"],
+      "runner_id": 21, "runner_name": "runner-a", "runner_group_name": "Default",
+      "status": "completed", "conclusion": "failure",
+      "created_at": "2026-01-06T12:05:02Z", "started_at": "2026-01-06T12:05:07Z", "completed_at": "2026-01-06T12:05:27Z",
+      "steps": []
+    },
+    {
+      "id": 7003, "run_id": 2001, "run_attempt": 1, "workflow_name": "CI",
+      "head_branch": "main", "head_sha": "cccc", "name": "test (linux, stable)",
+      "labels": ["self-hosted", "linux"],
+      "runner_id": 22, "runner_name": "runner-b", "runner_group_name": "Default",
+      "status": "completed", "conclusion": "success",
+      "created_at": null, "started_at": "2026-01-06T12:05:08Z", "completed_at": "2026-01-06T12:05:38Z",
+      "steps": []
+    },
+    {
+      "id": 7004, "run_id": 2001, "run_attempt": 1, "workflow_name": "CI",
+      "head_branch": "main", "head_sha": "cccc", "name": "publish",
+      "labels": ["ubuntu-latest"],
+      "runner_id": null, "runner_name": null, "runner_group_name": null,
+      "status": "completed", "conclusion": "skipped",
+      "created_at": "2026-01-06T12:05:40Z", "started_at": "2026-01-06T12:05:40Z", "completed_at": "2026-01-06T12:05:40Z",
+      "steps": []
+    },
+    {
+      "id": 7005, "run_id": 2001, "run_attempt": 2, "workflow_name": "CI",
+      "head_branch": "main", "head_sha": "cccc", "name": "test (linux, 1.22)",
+      "labels": ["self-hosted", "linux"],
+      "runner_id": null, "runner_name": null, "runner_group_name": null,
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-06T12:10:00Z", "started_at": "2026-01-06T12:10:04Z", "completed_at": "2026-01-06T12:10:28Z",
+      "steps": []
+    },
+    {
+      "id": 7006, "run_id": 2002, "run_attempt": 1, "workflow_name": "Lint",
+      "head_branch": "main", "head_sha": "cccc", "name": "lint",
+      "labels": ["ubuntu-latest"],
+      "runner_id": 12, "runner_name": "GitHub Actions 2", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "failure",
+      "created_at": "not-a-time", "started_at": "2026-01-06T12:20:00Z", "completed_at": "2026-01-06T12:20:09Z",
+      "steps": []
+    },
+    {
+      "id": 7007, "run_id": 2003, "run_attempt": 1, "workflow_name": "Lint",
+      "head_branch": "main", "head_sha": "cccc", "name": "lint",
+      "labels": ["ubuntu-latest"],
+      "runner_id": 13, "runner_name": "GitHub Actions 3", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-06T12:30:00Z", "started_at": "2026-01-06T12:30:02Z", "completed_at": "2026-01-06T12:30:12Z",
+      "steps": []
+    }
+  ]
+}

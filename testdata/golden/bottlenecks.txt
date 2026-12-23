@@ -1,0 +1,31 @@
+WORKFLOWS (jobs: 7 known, 1 unknown, 0 not applicable)
+WORKFLOW  JOBS  MEASURED  TOTAL_S  MEDIAN_S  LONGEST_S  UNKNOWN  REJECTED  SKIPPED
+CI        5     3/4       400      90        300        1        0         1
+Nightly   2     2/2       244.5    122.25    240.5      0        0         0
+unknown   1     0/1       unknown  unknown   unknown    0        1         0
+
+REQUESTED LABELS (jobs: 7 known, 1 unknown, 0 not applicable)
+LABEL          JOBS  MEASURED  TOTAL_S  MEDIAN_S  LONGEST_S  UNKNOWN  REJECTED  SKIPPED
+linux          4     3/4       630.5    240.5     300        1        0         0
+self-hosted    4     3/4       630.5    240.5     300        1        0         0
+gpu            3     2/3       540.5    270.25    300        1        0         0
+ubuntu-latest  3     1/2       10       10        10         0        1         1
+unknown        1     1/1       4        4         4          0        0         0
+
+OBSERVED RUNNERS (jobs: 5 known, 2 unknown, 1 not applicable)
+RUNNER            RUNNER_ID  GROUP           JOBS  MEASURED  TOTAL_S  MEDIAN_S  LONGEST_S  UNKNOWN  REJECTED  SKIPPED
+runner-gpu        42         GPU             2     2/2       540.5    270.25    300        0        0         0
+runner-a          41         Default         1     1/1       90       90        90         0        0         0
+GitHub Actions 1  31         GitHub Actions  1     1/1       10       10        10         0        0         0
+GitHub Actions 2  32         GitHub Actions  1     0/1       unknown  unknown   unknown    0        1         0
+unknown           unknown    unknown         2     1/2       4        4         4          1        0         0
+
+COVERAGE
+jobs: 8, run attempts: 4, duplicates ignored: 0
+created to start seconds: 5/7 measured (1 unknown, 1 rejected, 1 not applicable), total 644.5, median 90
+longest created to start seconds: 300
+
+ISSUES (1)
+run 3003 attempt 1 job 8007: negative_queue: start precedes queue time; duration rejected
+
+Wall-clock seconds from job creation to start. Largest measured total first, unknown last. A job counts under every label it requested, so label rows overlap.

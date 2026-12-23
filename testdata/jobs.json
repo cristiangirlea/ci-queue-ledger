@@ -1,0 +1,96 @@
+{
+  "total_count": 5,
+  "jobs": [
+    {
+      "id": 5005,
+      "run_id": 1002,
+      "run_attempt": 1,
+      "workflow_name": "Nightly",
+      "head_branch": "main",
+      "head_sha": "bbbb",
+      "name": "lint",
+      "labels": ["ubuntu-latest"],
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-01-05T11:05:00Z",
+      "started_at": "2026-01-05T11:04:00Z",
+      "completed_at": "2026-01-05T11:06:00Z",
+      "steps": [
+        {"name": "Run linter", "status": "completed", "conclusion": "success"}
+      ]
+    },
+    {
+      "id": 5004,
+      "run_id": 1002,
+      "run_attempt": 1,
+      "workflow_name": "Nightly",
+      "head_branch": "main",
+      "head_sha": "bbbb",
+      "name": "deploy-check",
+      "labels": ["self-hosted", "linux"],
+      "status": "completed",
+      "conclusion": "cancelled",
+      "created_at": "2026-01-05T11:00:00Z",
+      "started_at": null,
+      "completed_at": "2026-01-05T11:10:00Z",
+      "steps": []
+    },
+    {
+      "id": 5003,
+      "run_id": 1001,
+      "run_attempt": 2,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "head_sha": "aaaa",
+      "name": "build",
+      "labels": ["ubuntu-latest"],
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-01-05T10:20:00Z",
+      "started_at": "2026-01-05T10:22:00Z",
+      "completed_at": "2026-01-05T10:27:30Z",
+      "steps": [
+        {"name": "Build", "status": "completed", "conclusion": "success"},
+        {"name": "Upload build", "status": "completed", "conclusion": "success"}
+      ]
+    },
+    {
+      "id": 5002,
+      "run_id": 1001,
+      "run_attempt": 1,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "head_sha": "aaaa",
+      "name": "build",
+      "labels": ["ubuntu-latest"],
+      "status": "completed",
+      "conclusion": "failure",
+      "created_at": "2026-01-05T10:00:00Z",
+      "started_at": "2026-01-05T10:01:00Z",
+      "completed_at": "2026-01-05T10:05:00Z",
+      "steps": [
+        {"name": "Build", "status": "completed", "conclusion": "failure"},
+        {"name": "Upload build", "status": "completed", "conclusion": "skipped"}
+      ]
+    },
+    {
+      "id": 5001,
+      "run_id": 1001,
+      "run_attempt": 1,
+      "workflow_name": "CI",
+      "head_branch": "main",
+      "head_sha": "aaaa",
+      "name": "test",
+      "labels": ["ubuntu-latest"],
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-01-05T10:00:00Z",
+      "started_at": "2026-01-05T10:03:00Z",
+      "completed_at": "2026-01-05T10:08:00Z",
+      "steps": [
+        {"name": "Run tests", "status": "completed", "conclusion": "success"},
+        {"name": "Upload coverage", "status": "completed", "conclusion": "success"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "id": 9001, "run_id": 4001, "run_attempt": 1, "workflow_name": "CI", "name": "build",
+      "labels": ["ubuntu-latest"], "runner_name": "GitHub Actions 1", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-14T09:00:00Z", "started_at": "2026-01-14T09:00:10Z", "completed_at": "2026-01-14T09:05:20Z"
+    },
+    {
+      "id": 9002, "run_id": 4001, "run_attempt": 1, "workflow_name": "CI", "name": "test (linux)",
+      "labels": ["self-hosted", "linux"], "runner_name": "runner-a", "runner_group_name": "Default",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-14T09:05:22Z", "started_at": "2026-01-14T09:05:27Z", "completed_at": "2026-01-14T09:07:07Z"
+    },
+    {
+      "id": 9003, "run_id": 4001, "run_attempt": 1, "workflow_name": "CI", "name": "docs",
+      "labels": ["ubuntu-latest"], "runner_name": "GitHub Actions 2", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-14T09:00:00Z", "started_at": "2026-01-14T09:00:04Z", "completed_at": "2026-01-14T09:00:24Z"
+    },
+    {
+      "id": 9004, "run_id": 4002, "run_attempt": 1, "workflow_name": "CI", "name": "build",
+      "labels": ["ubuntu-latest"], "runner_name": "GitHub Actions 3", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-14T11:00:00Z", "started_at": "2026-01-14T11:00:20Z", "completed_at": "2026-01-14T11:04:50Z"
+    },
+    {
+      "id": 9005, "run_id": 4002, "run_attempt": 1, "workflow_name": "CI", "name": "test (linux)",
+      "labels": ["self-hosted", "linux"], "runner_name": null, "runner_group_name": null,
+      "status": "completed", "conclusion": "cancelled",
+      "created_at": "2026-01-14T11:04:52Z", "started_at": null, "completed_at": "2026-01-14T11:05:00Z"
+    },
+    {
+      "id": 9006, "run_id": 4002, "run_attempt": 1, "workflow_name": "CI", "name": "audit",
+      "labels": ["ubuntu-latest"], "runner_name": "GitHub Actions 4", "runner_group_name": "GitHub Actions",
+      "status": "completed", "conclusion": "success",
+      "created_at": "2026-01-14T11:00:00Z", "started_at": "2026-01-14T11:00:06Z", "completed_at": "2026-01-14T11:00:16Z"
+    }
+  ]
+}

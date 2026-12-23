@@ -1,0 +1,6 @@
+run_id,run_attempt,job_id,workflow,job,labels,status,outcome,queued_at,started_at,finished_at,queue_minutes,queue_state,run_minutes,run_state,upload_outcome,uploads_success,uploads_skipped,uploads_failure,uploads_other
+1001,1,5001,CI,test,ubuntu-latest,completed,success,2026-01-05T10:00:00Z,2026-01-05T10:03:00Z,2026-01-05T10:08:00Z,3.00,measured,5.00,measured,success,1,0,0,0
+1001,1,5002,CI,build,ubuntu-latest,completed,failure,2026-01-05T10:00:00Z,2026-01-05T10:01:00Z,2026-01-05T10:05:00Z,1.00,measured,4.00,measured,skipped,0,1,0,0
+1001,2,5003,CI,build,ubuntu-latest,completed,success,2026-01-05T10:20:00Z,2026-01-05T10:22:00Z,2026-01-05T10:27:30Z,2.00,measured,5.50,measured,success,1,0,0,0
+1002,1,5004,Nightly,deploy-check,linux|self-hosted,completed,cancelled,2026-01-05T11:00:00Z,unknown,2026-01-05T11:10:00Z,,unknown,,unknown,not_found,0,0,0,0
+1002,1,5005,Nightly,lint,ubuntu-latest,completed,success,2026-01-05T11:05:00Z,2026-01-05T11:04:00Z,2026-01-05T11:06:00Z,,rejected,2.00,measured,not_found,0,0,0,0

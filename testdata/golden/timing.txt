@@ -1,0 +1,29 @@
+JOBS
+RUN   ATT  JOB_ID  NAME                  OUTCOME  CREATED_TO_START_S  RUNTIME_S       REQUESTED          OBSERVED
+2001  1    7001    build                 success  10                  287             ubuntu-latest      GitHub Actions 1
+2001  1    7002    test (linux, 1.22)    failure  5                   20              linux|self-hosted  runner-a
+2001  1    7003    test (linux, stable)  success  unknown             30              linux|self-hosted  runner-b
+2001  1    7004    publish               skipped  not_applicable      not_applicable  ubuntu-latest      not_applicable
+2001  2    7005    test (linux, 1.22)    success  4                   24              linux|self-hosted  unknown
+2002  1    7006    lint                  failure  unknown             9               ubuntu-latest      GitHub Actions 2
+2003  1    7007    lint                  success  2                   10              ubuntu-latest      GitHub Actions 3
+
+REQUESTED ROUTES
+REQUESTED          JOBS  CREATED_TO_START_S  RUNTIME_S  RUNNER_KNOWN  OBSERVED_GROUPS
+linux|self-hosted  3     4.5 [2/3]           24 [3/3]   2/3           Default=2
+ubuntu-latest      4     6 [2/3]             10 [3/3]   3/3           GitHub Actions=3
+
+SAME-RUN RECOVERIES (1)
+run 2001 test (linux, 1.22): attempt 1 job 7002 failed, attempt 2 job 7005 passed
+
+COVERAGE
+jobs: 7, run attempts: 4, duplicates ignored: 0
+created to start seconds: 4/6 measured (2 unknown, 0 rejected, 1 not applicable), total 21, median 4.5
+runtime seconds: 6/6 measured (0 unknown, 0 rejected, 1 not applicable), total 380, median 22
+observed runner: 5/6 known
+failed logical jobs: 2 (1 recovered, 1 not recovered, 0 undetermined)
+
+ISSUES (1)
+run 2002 attempt 1 job 7006: invalid_timestamp: created_at is not an RFC 3339 timestamp
+
+Wall-clock seconds from job records; not billed time. Medians use measured jobs only.
